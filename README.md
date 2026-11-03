@@ -2,7 +2,11 @@
 
 Stackable bottom sheets for React Native. One provider, one hook. Sheets stack like cards: each new sheet slides up and the one beneath scales back and dims. Snap points, drag to dismiss, scroll hand-off, keyboard lift, Android back button, reduced motion. Everything animates on the UI thread with Reanimated and Gesture Handler.
 
-https://github.com/user-attachments/assets/REPLACE-WITH-UPLOADED-DEMO
+
+
+https://github.com/user-attachments/assets/6479d806-e957-4c2d-ab38-9b4b25a26595
+
+
 
 _Demo recorded on the iOS Simulator from the example app: [docs/demo.mp4](docs/demo.mp4)._
 
