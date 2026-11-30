@@ -8,7 +8,11 @@ import {
   View,
 } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { SheetScrollView, useSheet, useSheets } from '@asaddevworld/sheet-stack';
+import {
+  SheetScrollView,
+  useSheet,
+  useSheets,
+} from '@asaddevworld/sheet-stack';
 import { colors } from './theme';
 import { Button, SheetBody, Stepper } from './ui';
 
