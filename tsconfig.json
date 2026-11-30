@@ -2,7 +2,7 @@
   "compilerOptions": {
     "rootDir": ".",
     "paths": {
-      "rn-sheet-stack": ["./src/index"]
+      "@asaddevworld/sheet-stack": ["./src/index"]
     },
     "allowUnreachableCode": false,
     "allowUnusedLabels": false,
