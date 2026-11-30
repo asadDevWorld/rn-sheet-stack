@@ -13,13 +13,13 @@ _Demo recorded on the iOS Simulator from the example app: [docs/demo.mp4](docs/d
 ## Install
 
 ```bash
-npm install rn-sheet-stack react-native-reanimated react-native-worklets react-native-gesture-handler react-native-safe-area-context
+npm install @asaddevworld/sheet-stack react-native-reanimated react-native-worklets react-native-gesture-handler react-native-safe-area-context
 ```
 
 With Expo:
 
 ```bash
-npx expo install rn-sheet-stack react-native-reanimated react-native-worklets react-native-gesture-handler react-native-safe-area-context
+npx expo install @asaddevworld/sheet-stack react-native-reanimated react-native-worklets react-native-gesture-handler react-native-safe-area-context
 ```
 
 Requires React Native 0.76 or newer, Reanimated 4, and Gesture Handler 3. Follow their installation guides once (Babel plugin for Worklets, `GestureHandlerRootView` at the root).
@@ -31,7 +31,7 @@ Wrap the app once:
 ```tsx
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
-import { SheetProvider } from 'rn-sheet-stack';
+import { SheetProvider } from '@asaddevworld/sheet-stack';
 
 export default function App() {
   return (
@@ -49,7 +49,7 @@ export default function App() {
 ## Usage
 
 ```tsx
-import { useSheets, SheetScrollView } from 'rn-sheet-stack';
+import { useSheets, SheetScrollView } from '@asaddevworld/sheet-stack';
 
 function PickCity() {
   const sheets = useSheets();
