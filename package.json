@@ -1,5 +1,5 @@
 {
-  "name": "rn-sheet-stack",
+  "name": "@asaddevworld/sheet-stack",
   "version": "0.1.0",
   "description": "Stackable bottom sheets for React Native: one provider, one hook, card-stack animation, snap points, gestures",
   "main": "./lib/module/index.js",
@@ -63,7 +63,8 @@
   },
   "homepage": "https://github.com/asadDevWorld/rn-sheet-stack#readme",
   "publishConfig": {
-    "registry": "https://registry.npmjs.org/"
+    "registry": "https://registry.npmjs.org/",
+    "access": "public"
   },
   "devDependencies": {
     "@eslint/compat": "^2.1.1",
