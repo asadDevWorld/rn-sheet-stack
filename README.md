@@ -6,11 +6,11 @@ Stackable bottom sheets for React Native. One provider, one hook. Sheets stack l
 
 
 
-https://github.com/user-attachments/assets/6479d806-e957-4c2d-ab38-9b4b25a26595
+<a href="https://github.com/asadDevWorld/rn-sheet-stack/blob/main/docs/demo.mp4"><img src="https://raw.githubusercontent.com/asadDevWorld/rn-sheet-stack/main/docs/demo.gif" width="300" alt="rn-sheet-stack demo" /></a>
 
 
 
-_Demo recorded on the iOS Simulator from the example app: [docs/demo.mp4](docs/demo.mp4)._
+_Demo recorded on the iOS Simulator from the example app, shown at 2x speed. Full video: [docs/demo.mp4](docs/demo.mp4)._
 
 ## Install
 
