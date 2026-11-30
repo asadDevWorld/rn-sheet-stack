@@ -1,5 +1,7 @@
 # rn-sheet-stack
 
+[![npm](https://img.shields.io/npm/v/@asaddevworld/sheet-stack)](https://www.npmjs.com/package/@asaddevworld/sheet-stack)
+
 Stackable bottom sheets for React Native. One provider, one hook. Sheets stack like cards: each new sheet slides up and the one beneath scales back and dims. Snap points, drag to dismiss, scroll hand-off, keyboard lift, Android back button, reduced motion. Everything animates on the UI thread with Reanimated and Gesture Handler.
 
 
