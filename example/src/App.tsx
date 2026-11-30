@@ -1,7 +1,7 @@
 import { StyleSheet } from 'react-native';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
-import { SheetProvider } from 'rn-sheet-stack';
+import { SheetProvider } from '@asaddevworld/sheet-stack';
 import { Home } from './Home';
 
 export default function App() {
